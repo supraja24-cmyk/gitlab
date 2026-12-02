@@ -1,0 +1,7 @@
+# My First Python Program
+
+name = "Supraja"
+
+print("Hello, World!")
+print("Welcome to GitHub!")
+print("My name is", name)
